@@ -55,7 +55,7 @@ sentence-maker/
 
 2. Clone this repository and navigate into the folder:
 ```bash
-git clone https://github.com/your-username/sentence-maker.git
+git clone https://github.com/karianjahi/sentence-maker.git
 cd sentence-maker
 ```
 
